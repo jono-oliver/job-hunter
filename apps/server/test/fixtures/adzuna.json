@@ -1,0 +1,103 @@
+{
+  "results": [
+    {
+      "contract_type": "contract",
+      "salary_is_predicted": "0",
+      "id": "5983489710",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "RNLI"
+      },
+      "title": "Applications Developer",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5983489710?se=example&utm_medium=api&utm_source=example&v=example",
+      "salary_max": 49976,
+      "contract_time": "full_time",
+      "salary_min": 42479,
+      "created": "2026-11-30T17:32:52Z",
+      "description": "Applications Developer Salary: £42,479 to £49,976 (dependent on experience) Contract Type: Temporary - Fixed Term Contract or Secondment Hours: Full Time Location: Poole, Dorset, England Location Description: Remote/homebased within the UK or ROI, or Hybrid between home and Poole (depending on locat",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "area": [
+          "UK",
+          "South West England",
+          "Dorset",
+          "Poole"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Poole, Dorset"
+      }
+    },
+    {
+      "contract_type": "contract",
+      "salary_is_predicted": "0",
+      "id": "5983358667",
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "title": "Applications Developer",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "RNLI"
+      },
+      "salary_max": 49976,
+      "redirect_url": "https://www.adzuna.co.uk/jobs/details/5983358667?utm_medium=api&utm_source=example",
+      "contract_time": "full_time",
+      "salary_min": 42479,
+      "created": "2026-11-30T13:17:16Z",
+      "description": "Salary: £42,479 - 49,976 per year Requirements: Professional experience developing web applications using front-end and back-end technologies. Experience with C#, .NET, JavaScript, TypeScript, HTML, Tailwind, CSS, or comparable modern development tools. Experience using a reactive front-end framewor",
+      "category": {
+        "__CLASS__": "Adzuna::API::Response::Category",
+        "tag": "it-jobs",
+        "label": "IT Jobs"
+      },
+      "location": {
+        "area": [
+          "UK",
+          "South West England",
+          "Dorset",
+          "Poole",
+          "Oakdale"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Oakdale, Poole"
+      }
+    },
+    {
+      "location": {
+        "area": [
+          "UK",
+          "South West England",
+          "Dorset",
+          "Poole",
+          "Branksome"
+        ],
+        "__CLASS__": "Adzuna::API::Response::Location",
+        "display_name": "Branksome, Poole"
+      },
+      "category": {
+        "label": "IT Jobs",
+        "tag": "it-jobs",
+        "__CLASS__": "Adzuna::API::Response::Category"
+      },
+      "description": "Applications Developer Salary: £42,479 to £49,976 (dependent on experience) Contract Type: Temporary - Fixed Term Contract or Secondment Hours: Full Time Location: Poole, Dorset, England Location Description: Remote/homebased within the UK or ROI, or Hybrid between home and Poole (depending on locat",
+      "created": "2026-11-30T13:06:16Z",
+      "salary_min": 42479,
+      "contract_time": "full_time",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/5983342889?se=example&utm_medium=api&utm_source=example&v=example",
+      "salary_max": 49976,
+      "__CLASS__": "Adzuna::API::Response::Job",
+      "company": {
+        "__CLASS__": "Adzuna::API::Response::Company",
+        "display_name": "RNLI"
+      },
+      "title": "Applications Developer",
+      "id": "5983342889",
+      "salary_is_predicted": "0",
+      "contract_type": "contract"
+    }
+  ],
+  "count": 28
+}

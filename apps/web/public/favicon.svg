@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d5dfc"/>
+      <stop offset="1" stop-color="#b26cf9"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#g)"/>
+  <rect width="32" height="32" rx="8" fill="url(#shine)"/>
+  <!-- Same target mark as the sidebar logo (24-unit icon scaled into the tile) -->
+  <g transform="translate(4 4)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round">
+    <circle cx="12" cy="12" r="8" opacity="0.55"/>
+    <circle cx="12" cy="12" r="3.5"/>
+    <path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>
+  </g>
+</svg>

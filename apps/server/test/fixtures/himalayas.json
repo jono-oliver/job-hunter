@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+      "title": "Front-end Developer - Tebex",
+      "excerpt": "Description We're on the hunt for a Front-end Developer to join the front end team at Tebex As a Front end developer, you’ll help spearhead the development of innovative features, ensuring our product",
+      "description": "<h3>Description</h3><p>We're on the hunt for a Front-end Developer to join the front end team at Tebex </p><p>As a Front end developer, you’ll help spearhead the development of innovative features, ensuring our products not only meet but exceed our high standards of user experience. You'll craft sea",
+      "companyName": "Overwolf",
+      "minSalary": null,
+      "maxSalary": null,
+      "currency": null,
+      "salaryPeriod": "annual",
+      "locationRestrictions": [
+        "United Kingdom"
+      ],
+      "pubDate": 1795001233,
+      "applicationLink": "https://himalayas.app/companies/overwolf/jobs/front-end-developer-tebex?utm_source=api",
+      "guid": "https://himalayas.app/companies/overwolf/jobs/front-end-developer-tebex"
+    },
+    {
+      "title": "Senior Frontend developer",
+      "excerpt": "We're seeking a skilled and innovative Frontend Developer to join our dynamic team and play a key role in crafting state-of-the-art solutions.",
+      "description": "<p>We're seeking a skilled and innovative <strong>Frontend Developer</strong> to join our dynamic team and play a key role in crafting state-of-the-art solutions. In this long-term project, youll focus on building a sophisticated marketing platform, with a primary emphasis on <strong>frontend develo",
+      "companyName": "Hivex",
+      "minSalary": null,
+      "maxSalary": null,
+      "currency": null,
+      "salaryPeriod": "annual",
+      "locationRestrictions": [],
+      "pubDate": 1795540379,
+      "applicationLink": "https://himalayas.app/companies/hivex/jobs/senior-frontend-developer-1838479912?utm_source=api",
+      "guid": "https://himalayas.app/companies/hivex/jobs/senior-frontend-developer-1838479912"
+    }
+  ],
+  "totalCount": 150
+}

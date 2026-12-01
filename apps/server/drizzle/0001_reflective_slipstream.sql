@@ -1,0 +1,1 @@
+ALTER TABLE `jobs` ADD `salary_currency` text DEFAULT 'GBP' NOT NULL;

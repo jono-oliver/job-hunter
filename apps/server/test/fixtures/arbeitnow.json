@@ -1,0 +1,37 @@
+{
+  "data": [
+    {
+      "slug": "remote-staff-software-engineer-security-factory-static-analysis-94728",
+      "company_name": "gitlab",
+      "title": "Staff Software Engineer, Security Factory: Static Analysis",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-software-engineer-security-factory-static-analysis-94728",
+      "location": "Remote",
+      "created_at": 1796108117
+    },
+    {
+      "slug": "account-executive-london-498298",
+      "company_name": "saucelabs",
+      "title": "Account Executive",
+      "description": "&lt;h3&gt;About Us&lt;/h3&gt;\n&lt;p&gt;Sauce Labs is the world’s largest full-lifecycle, test automation platform, and the company behind Selenium. Trusted by 80% of the world’s top ten largest financial institutions and over 300,000 enterprise users, Sauce Labs provides the only AI platform capable",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/saucelabs/account-executive-london-498298",
+      "location": "London",
+      "created_at": 1796108119
+    },
+    {
+      "slug": "senior-account-executive-insurance-saas-background-309759",
+      "company_name": "shifttechnology",
+      "title": "Senior Account Executive - Insurance & SaaS background",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;span style=&quot;font-size: 12pt; font-family: arial, helvetica, sans-serif;&quot;&gt;Shift delivers AI agents that transform insurers&#39; most critical work. By combining deep industry expertise and unmatched data resources, Shift provides pr",
+      "remote": false,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/shifttechnology/senior-account-executive-insurance-saas-background-309759",
+      "location": "",
+      "created_at": 1796108117
+    }
+  ],
+  "links": {
+    "next": null
+  }
+}

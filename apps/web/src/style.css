@@ -1,0 +1,173 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* Theme is chosen by data-theme on <html> (set before first paint in index.html). */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-rise: rise 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-pop: pop 0.18s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @keyframes shimmer {
+    from { background-position: -200% 0; }
+    to { background-position: 200% 0; }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: scale(0.97) translateY(-4px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+/*
+ * Design tokens. Dark is the primary theme (near-black canvas, soft hairline
+ * borders, violet accent); light mirrors it. Components use these via
+ * Tailwind's arbitrary-property syntax, e.g. bg-(--surface).
+ */
+:root {
+  --bg: #f6f6f7;
+  --bg-glow: color-mix(in oklab, #6d5dfc 7%, transparent);
+  --surface: #ffffff;
+  --surface-2: #f1f1f3;
+  --surface-3: #e8e8ec;
+  --border: rgb(15 15 30 / 0.08);
+  --border-strong: rgb(15 15 30 / 0.14);
+  --text: #121216;
+  --text-muted: #6b6d78;
+  --text-faint: #9a9ca6;
+  --accent: #5b4cf0;
+  --accent-hover: #4c3ddf;
+  --accent-2: #a855f7;
+  --accent-soft: rgb(91 76 240 / 0.09);
+  --accent-text: #4b3ccf;
+  --good: #0f9f6e;
+  --good-soft: rgb(15 159 110 / 0.1);
+  --warn: #c27a06;
+  --warn-soft: rgb(194 122 6 / 0.1);
+  --info: #2878d8;
+  --info-soft: rgb(40 120 216 / 0.1);
+  --danger: #dc3b3b;
+  --shadow: 0 1px 2px rgb(15 15 30 / 0.04), 0 4px 16px -4px rgb(15 15 30 / 0.08);
+  --shadow-lg: 0 24px 64px -12px rgb(15 15 30 / 0.25), 0 0 0 1px var(--border);
+  --avatar-l: 48%;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #08080b;
+  --bg-glow: color-mix(in oklab, #7c6cff 13%, transparent);
+  --surface: #0f0f13;
+  --surface-2: #16161c;
+  --surface-3: #1e1e26;
+  --border: rgb(255 255 255 / 0.065);
+  --border-strong: rgb(255 255 255 / 0.12);
+  --text: #ececf1;
+  --text-muted: #8b8d98;
+  --text-faint: #5d5f6a;
+  --accent: #7c6cff;
+  --accent-hover: #8f81ff;
+  --accent-2: #c084fc;
+  --accent-soft: rgb(124 108 255 / 0.13);
+  --accent-text: #a99fff;
+  --good: #34d399;
+  --good-soft: rgb(52 211 153 / 0.12);
+  --warn: #fbbf24;
+  --warn-soft: rgb(251 191 36 / 0.12);
+  --info: #60a5fa;
+  --info-soft: rgb(96 165 250 / 0.12);
+  --danger: #f87171;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px -8px rgb(0 0 0 / 0.5);
+  --shadow-lg: 0 24px 80px -12px rgb(0 0 0 / 0.7), 0 0 0 1px var(--border-strong);
+  --avatar-l: 74%;
+  color-scheme: dark;
+}
+
+html {
+  font-feature-settings: 'cv11', 'ss01', 'ss03'; /* Inter: single-storey a, open digits */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Applied briefly while switching theme so colours cross-fade instead of snapping. */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    fill 0.3s ease,
+    stroke 0.3s ease !important;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 35%, transparent);
+}
+
+/* Quiet scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--surface-3) transparent;
+}
+
+@layer components {
+  /* Primary action: violet gradient with an inner highlight */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 text-sm font-medium text-white transition-all duration-150 disabled:opacity-60;
+    height: 2.25rem;
+    background: linear-gradient(180deg, var(--accent-hover), var(--accent));
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.2),
+      0 0 0 1px color-mix(in oklab, var(--accent) 80%, black),
+      0 4px 14px -4px color-mix(in oklab, var(--accent) 60%, transparent);
+  }
+  .btn-primary:hover:not(:disabled) {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+  .btn-primary:active:not(:disabled) {
+    transform: none;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-(--border) bg-(--surface) px-3 text-sm font-medium text-(--text) transition-colors duration-150 hover:border-(--border-strong) hover:bg-(--surface-2) disabled:opacity-50;
+    height: 2.25rem;
+  }
+
+  .panel {
+    @apply rounded-xl border border-(--border) bg-(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-medium tracking-[0.08em] text-(--text-faint) uppercase;
+  }
+
+  .chip {
+    @apply inline-flex h-6 items-center gap-1 rounded-md border border-(--border) bg-(--surface)/70 px-2;
+  }
+
+  .kbd {
+    @apply inline-flex h-[18px] min-w-[18px] items-center justify-center rounded border border-(--border-strong) bg-(--surface-2) px-1 font-mono text-[10px] leading-none text-(--text-muted);
+  }
+
+  .input {
+    @apply h-9 w-full rounded-lg border border-(--border) bg-(--surface) px-3 text-sm text-(--text) outline-none transition-colors placeholder:text-(--text-faint) hover:border-(--border-strong) focus:border-(--accent) focus:ring-[3px] focus:ring-(--accent)/20;
+  }
+}

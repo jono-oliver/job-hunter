@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2a55d6c9-c564-443a-be3e-a3851db5a93b",
+    "text": "Account Executive - Commercial, Spotify Technology",
+    "hostedUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b",
+    "categories": {
+      "commitment": "Permanent",
+      "department": "Operations and Business Support",
+      "location": "New York, NY",
+      "team": "Platform",
+      "allLocations": [
+        "New York, NY"
+      ]
+    },
+    "workplaceType": "hybrid",
+    "createdAt": 1792767640768,
+    "descriptionPlain": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support",
+    "salaryRange": null
+  },
+  {
+    "id": "2d67c471-9015-41c0-a041-b982ec4a14fd",
+    "text": "Account Executive - Commercial, Spotify Technology",
+    "hostedUrl": "https://jobs.lever.co/spotify/2d67c471-9015-41c0-a041-b982ec4a14fd",
+    "categories": {
+      "commitment": "Permanent",
+      "department": "Operations and Business Support",
+      "location": "London",
+      "team": "Platform",
+      "allLocations": [
+        "London"
+      ]
+    },
+    "workplaceType": "hybrid",
+    "createdAt": 1792792277203,
+    "descriptionPlain": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support",
+    "salaryRange": null
+  }
+]
